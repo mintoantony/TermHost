@@ -228,4 +228,4 @@ MSI. A newer version replaces an installed older one.
 | `GitHubItems.cs` | Reads open pull requests and issues with `gh`. |
 | `installer/` | The WiX source and the script that builds the MSI. |
 
-xterm.js and its fit add-on are included under `Resources/Raw/wwwroot` (MIT licence).
+xterm.js and its fit and Unicode 11 add-ons are included under `Resources/Raw/wwwroot` (MIT licence).
