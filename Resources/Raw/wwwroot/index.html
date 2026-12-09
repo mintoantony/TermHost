@@ -614,6 +614,7 @@
 <script src="_framework/hybridwebview.js"></script>
 <script src="xterm.js"></script>
 <script src="addon-fit.js"></script>
+<script src="addon-unicode11.js"></script>
 <script>
   // ansi: the 16 terminal colours, black..white then their bright variants.
   const THEMES = {
@@ -696,10 +697,13 @@
       fontFamily: '"CaskaydiaCove NFM", "MesloLGS Nerd Font Mono", "Cascadia Mono", Consolas, monospace',
       fontSize: 14,
       cursorBlink: true,
+      allowProposedApi: true,
       theme: termTheme(THEMES[settings.theme] ?? THEMES['Catppuccin Mocha'])
     });
     const fit = new FitAddon.FitAddon();
     term.loadAddon(fit);
+    term.loadAddon(new Unicode11Addon.Unicode11Addon());
+    term.unicode.activeVersion = '11';
     terms.set(id, { term, fit, pane, tab });
 
     activate(id);
